@@ -83,15 +83,20 @@
       </a>
     </td>
     <td>
+      <a href="https://github.com/ZTE-AICloud/Co-Sight">
+        <img height="25" valign="middle" src="./docs/cases/zte.png" alt="ZTE AICloud" />
+      </a>
+    </td>
+    <td>
       <a href="https://github.com/MRC-Epid-it24/intake24">
         <img height="30" valign="middle" src="./docs/cases/mrc_tu_cambridge.png" alt="MRC Epidemiology Unit / University of Cambridge" />
       </a>
     </td>
+  </tr>
+  <tr align="center">
     <td>
       <a href="https://github.com/sharevb/it-tools"><img height="50" valign="middle" src="./docs/cases/it-tools.png" alt="IT Tools" /></a>
     </td>
-  </tr>
-  <tr align="center">
     <td>
       <a href="https://github.com/RockChinQ/LangBot"><img height="35" valign="middle" src="./docs/cases/langbot.png" alt="LangBot" /></a>
       <a href="https://github.com/RockChinQ/LangBot"> LangBot</a>
@@ -99,10 +104,6 @@
     <td>
       <a href="https://github.com/mealie-recipes/mealie"><img height="35" valign="middle" src="./docs/cases/mealie.png" alt="Mealie" /></a>
       <a href="https://github.com/mealie-recipes/mealie"> Mealie</a>
-    </td>
-    <td>
-      <a href="https://github.com/moyangzhan/langchain4j-aideepin"><img height="35" valign="middle" src="./docs/cases/aideepin.png" alt="LangChain4j-AIDeepin" /></a>
-      <a href="https://github.com/moyangzhan/langchain4j-aideepin"> LangChain4j-AIDeepin</a>
     </td>
   </tr>
   <tr align="center">
@@ -123,12 +124,16 @@
     <td>
       <a href="https://github.com/MISP/MISP-Fleet-Commander"><img height="40" valign="middle" src="./docs/cases/misp.png" alt="MISP" /></a>
     </td>
+    <td>
+      <a href="https://github.com/moyangzhan/langchain4j-aideepin"><img height="35" valign="middle" src="./docs/cases/aideepin.png" alt="LangChain4j-AIDeepin" /></a>
+      <a href="https://github.com/moyangzhan/langchain4j-aideepin"> LangChain4j-AIDeepin</a>
+    </td>
   </tr>
 </table>
 
 > [!Important]
 >
-> json-editor-vue had surpassed [4 million downloads](https://npm.chart.dev/json-editor-vue): <a href="https://npm-stat.com/charts.html?package=json-editor-vue&from=2020-07-15"><img alt="npm downloads" src="https://img.shields.io/npm/dm/json-editor-vue?label=npm&color=cb3837"></a> <a href="https://www.jsdelivr.com/package/npm/json-editor-vue"><img alt="jsDelivr downloads" src="https://data.jsdelivr.com/v1/package/npm/json-editor-vue/badge?period=all&style=rounded"></a>
+> json-editor-vue downloads <a href="https://github.com/cloydlau/json-editor-vue/blob/main/.github/downloads.json"><img alt="Includes npm, cnpm and JSR downloads, jsDelivr CDN hits and JSR metadata requests. JSR counts cover recorded history only." title="Includes npm, cnpm and JSR downloads, jsDelivr CDN hits and JSR metadata requests. JSR counts cover recorded history only." src="./docs/downloads.svg"></a> <a href="https://npm-stat.com/charts.html?package=json-editor-vue&from=2020-07-15"><img alt="Monthly npm downloads" src="./docs/npm-downloads.svg"></a> <a href="https://www.jsdelivr.com/package/npm/json-editor-vue"><img alt="Total jsDelivr hits" src="./docs/jsdelivr-hits.svg"></a>
 >
 > While having a extremely dismal number of Stars: <a href="https://github.com/cloydlau/json-editor-vue/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/cloydlau/json-editor-vue?color=9f7be1&logo=github&style=flat"></a>
 >
