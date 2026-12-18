@@ -20,21 +20,11 @@ jobs:
         with:
           version: latest
 
-      # Same as ci.yml: keep lts/* for auto upgrades, retry once on API timeout.
+      # Match the LTS major used by CI and reuse the runner's cached installation.
       - name: Set node version to LTS
-        id: setup-node
-        continue-on-error: true
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
-          node-version: lts/*
-          cache: pnpm
-          registry-url: https://registry.npmjs.org
-
-      - name: Retry set node version to LTS
-        if: steps.setup-node.outcome == 'failure'
-        uses: actions/setup-node@v4
-        with:
-          node-version: lts/*
+          node-version: 26
           cache: pnpm
           registry-url: https://registry.npmjs.org
 
