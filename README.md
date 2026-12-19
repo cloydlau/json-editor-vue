@@ -133,7 +133,7 @@
 
 > [!Important]
 >
-> json-editor-vue downloads <a href="https://github.com/cloydlau/json-editor-vue/blob/main/.github/downloads.json"><img alt="Includes npm, cnpm and JSR downloads, jsDelivr CDN hits and JSR metadata requests. JSR counts cover recorded history only." title="Includes npm, cnpm and JSR downloads, jsDelivr CDN hits and JSR metadata requests. JSR counts cover recorded history only." src="./docs/downloads.svg"></a> <a href="https://npm-stat.com/charts.html?package=json-editor-vue&from=2020-07-15"><img alt="Monthly npm downloads" src="./docs/npm-downloads.svg"></a> <a href="https://www.jsdelivr.com/package/npm/json-editor-vue"><img alt="Total jsDelivr hits" src="./docs/jsdelivr-hits.svg"></a>
+> json-editor-vue downloads <a href="https://github.com/cloydlau/json-editor-vue/blob/main/.github/downloads.json"><img height="20" alt="Includes npm, cnpm and JSR downloads, jsDelivr CDN hits and JSR metadata requests. JSR counts cover recorded history only." title="Includes npm, cnpm and JSR downloads, jsDelivr CDN hits and JSR metadata requests. JSR counts cover recorded history only." src="./docs/downloads.svg"></a> <a href="https://npm-stat.com/charts.html?package=json-editor-vue&from=2020-07-15"><img height="20" alt="Monthly npm downloads" src="./docs/npm-downloads.svg"></a> <a href="https://www.jsdelivr.com/package/npm/json-editor-vue"><img height="20" alt="Total jsDelivr hits" src="./docs/jsdelivr-hits.svg"></a>
 >
 > While having a extremely dismal number of Stars: <a href="https://github.com/cloydlau/json-editor-vue/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/cloydlau/json-editor-vue?color=9f7be1&logo=github&style=flat"></a>
 >

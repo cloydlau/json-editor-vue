@@ -133,7 +133,7 @@
 
 > [!Important]
 >
-> json-editor-vue 下载量 <a href="https://github.com/cloydlau/json-editor-vue/blob/main/.github/downloads.json"><img alt="汇总 npm、cnpm 和 JSR 下载量，以及 jsDelivr CDN 请求和 JSR 元数据请求。JSR 仅计入已记录的数据。" title="汇总 npm、cnpm 和 JSR 下载量，以及 jsDelivr CDN 请求和 JSR 元数据请求。JSR 仅计入已记录的数据。" src="./downloads.zh-CN.svg"></a> <a href="https://npm-stat.com/charts.html?package=json-editor-vue&from=2020-07-15"><img alt="npm 月下载量" src="./npm-downloads.svg"></a> <a href="https://www.jsdelivr.com/package/npm/json-editor-vue"><img alt="jsDelivr 累计请求量" src="./jsdelivr-hits.svg"></a>
+> json-editor-vue 下载量 <a href="https://github.com/cloydlau/json-editor-vue/blob/main/.github/downloads.json"><img height="20" alt="汇总 npm、cnpm 和 JSR 下载量，以及 jsDelivr CDN 请求和 JSR 元数据请求。JSR 仅计入已记录的数据。" title="汇总 npm、cnpm 和 JSR 下载量，以及 jsDelivr CDN 请求和 JSR 元数据请求。JSR 仅计入已记录的数据。" src="./downloads.zh-CN.svg"></a> <a href="https://npm-stat.com/charts.html?package=json-editor-vue&from=2020-07-15"><img height="20" alt="npm 月下载量" src="./npm-downloads.svg"></a> <a href="https://www.jsdelivr.com/package/npm/json-editor-vue"><img height="20" alt="jsDelivr 累计请求量" src="./jsdelivr-hits.svg"></a>
 >
 > 与 Star 数量是天上地下的差别：<a href="https://github.com/cloydlau/json-editor-vue/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/cloydlau/json-editor-vue?color=9f7be1&logo=github&style=flat"></a>
 >
