@@ -1,11 +1,11 @@
 {
-  "total": 6393196,
-  "npmMonthly": 213577,
+  "total": 6457086,
+  "npmMonthly": 221931,
   "channels": {
-    "npm": 5913095,
-    "cnpm": 316955,
-    "jsDelivrHits": 161357,
-    "jsr": 1789
+    "npm": 5969470,
+    "cnpm": 323945,
+    "jsDelivrHits": 161849,
+    "jsr": 1822
   },
   "cnpmYears": {
     "2020": 66,
@@ -61,6 +61,12 @@
     "2026-12-10 npm_tarball": 1,
     "2026-12-10 jsr_meta": 73,
     "2026-12-11 npm_tarball": 1,
-    "2026-12-11 jsr_meta": 108
+    "2026-12-11 jsr_meta": 108,
+    "2026-12-15 jsr_meta": 5,
+    "2026-12-16 jsr_meta": 6,
+    "2026-12-17 jsr_meta": 6,
+    "2026-12-18 jsr_meta": 6,
+    "2026-12-19 jsr_meta": 6,
+    "2026-12-20 jsr_meta": 4
   }
 }
