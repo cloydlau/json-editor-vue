@@ -2,8 +2,8 @@ name: Update download badges
 
 on:
   schedule:
-    # Wednesdays at 12:27 in Shanghai.
-    - cron: '27 4 * * 3'
+    # The first day of each month at 12:27 in Shanghai.
+    - cron: '27 4 1 * *'
   workflow_dispatch:
 
 permissions:

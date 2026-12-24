@@ -7,4 +7,4 @@ The download badges use two brand marks from the SVG Logos collection on [Icône
 
 The local SVGs retain the paths, colors and view boxes from Icônes. The generator sets their size and position.
 
-Run `node scripts/update-downloads.mjs --render` to regenerate the SVG badges in `docs/` from the saved statistics without contacting any registry. The weekly workflow refreshes the statistics before rendering. Monthly npm downloads are shown separately and are already included in the lifetime total.
+Run `node scripts/update-downloads.mjs --render` to regenerate the SVG badges in `docs/` from the saved statistics without contacting any registry. The monthly workflow refreshes the statistics before rendering. Monthly npm downloads are shown separately and are already included in the lifetime total.
